@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Design"
+  short_description: "Design the smallest complete test strategy"
+  default_prompt: "Use $test-design to derive the right unit, integration, contract, and smoke tests from the current plan."

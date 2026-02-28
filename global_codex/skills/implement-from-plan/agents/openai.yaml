@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement From Plan"
+  short_description: "Implement approved changes without scope creep"
+  default_prompt: "Use $implement-from-plan to execute the approved checkpoint with minimal scope and explicit checklist updates."

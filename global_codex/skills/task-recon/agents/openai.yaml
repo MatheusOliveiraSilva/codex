@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Recon"
+  short_description: "Map task impact before architecture changes"
+  default_prompt: "Use $task-recon to inspect this task and map the affected modules, contracts, tests, and unknowns."

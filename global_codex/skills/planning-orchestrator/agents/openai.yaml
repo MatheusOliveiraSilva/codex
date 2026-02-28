@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning Orchestrator"
+  short_description: "Coordinate checkpointed planning across repos"
+  default_prompt: "Use $planning-orchestrator to build or resume a checkpointed plan for this task before implementation."

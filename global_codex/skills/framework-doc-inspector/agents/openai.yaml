@@ -1,0 +1,4 @@
+interface:
+  display_name: "Framework Doc Inspector"
+  short_description: "Inspect official framework docs before code changes"
+  default_prompt: "Use $framework-doc-inspector to inspect the current official framework docs before we change this framework-driven code."

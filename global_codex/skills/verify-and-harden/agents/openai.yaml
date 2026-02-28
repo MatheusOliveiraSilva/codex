@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify and Harden"
+  short_description: "Run final validation and record residual risk"
+  default_prompt: "Use $verify-and-harden to validate the implementation, run smoke checks, and summarize remaining risks."

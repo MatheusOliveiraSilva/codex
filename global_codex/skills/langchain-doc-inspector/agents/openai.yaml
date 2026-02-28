@@ -1,0 +1,3 @@
+interface:
+  display_name: "LangChain Doc Inspector"
+  short_description: "Inspect LangChain/LangGraph docs before code changes"

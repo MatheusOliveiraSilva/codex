@@ -1,0 +1,28 @@
+model = "gpt-5.3-codex"
+model_reasoning_effort = "high"
+experimental_use_rmcp_client = true
+multi_agent = true
+
+[agents.recon]
+description = "Maps repo structure, impacted modules, contracts, and existing tests."
+config_file = "~/.codex/agents/recon.md"
+
+[agents.framework_docs]
+description = "Inspects official framework documentation and extracts implementation constraints."
+config_file = "~/.codex/agents/framework-docs.md"
+
+[agents.architecture]
+description = "Builds minimal-change architecture options, tradeoffs, and rollout implications."
+config_file = "~/.codex/agents/architecture.md"
+
+[agents.testing]
+description = "Designs the smallest complete validation strategy for the proposed change."
+config_file = "~/.codex/agents/testing.md"
+
+[agents.observability]
+description = "Analyzes validation, smoke checks, logs, probes, and operational hardening needs."
+config_file = "~/.codex/agents/observability.md"
+
+[agents.contracts]
+description = "Checks cross-repo, API, schema, and integration contract impacts."
+config_file = "~/.codex/agents/contracts.md"
